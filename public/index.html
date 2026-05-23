@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teaching Blog</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <h1><a href="/">Teaching Blog</a></h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 style="margin-bottom:1.2rem;">Latest Posts</h2>
+    <div id="card-grid" class="card-grid"></div>
+    <p id="empty" class="empty" style="display:none;">
+      No blog posts yet. Log in to the dashboard to create one.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Teaching Blog — built with Node.js + Express.</p>
+  </footer>
+
+  <script src="/js/home.js"></script>
+</body>
+</html>

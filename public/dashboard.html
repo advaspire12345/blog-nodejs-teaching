@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <h1><a href="/">Teaching Blog</a></h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="dashboard-header">
+      <h2 style="margin:0;">Dashboard</h2>
+      <div class="actions">
+        <a href="/dashboard/new" class="btn btn-primary">+ New Post</a>
+        <button id="logout-btn" class="btn btn-secondary">Logout</button>
+      </div>
+    </div>
+
+    <div id="table-wrap"></div>
+    <p id="empty" class="empty" style="display:none;">
+      No blog posts yet. Click "New Post" to create the first one.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Teaching Blog</p>
+  </footer>
+
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

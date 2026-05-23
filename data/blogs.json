@@ -1,0 +1,79 @@
+[
+  {
+    "id": "1",
+    "title": "Getting Started with Node.js",
+    "shortDescription": "A beginner-friendly walkthrough of installing Node.js and writing your first server.",
+    "author": "Jane Doe",
+    "authorImage": "/images/1author.jpg",
+    "date": "2026-04-10",
+    "image": "/images/1cover.png",
+    "content": "Node.js lets you run JavaScript outside the browser. In this lesson we install Node, run our first script, and explore the built-in 'http' module.",
+    "sections": [
+      {
+        "subtitle": "Installing Node.js",
+        "image": "https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=800",
+        "body": "Download the LTS version from nodejs.org. After install, open a terminal and run 'node -v' to confirm it works."
+      },
+      {
+        "subtitle": "Your First Server",
+        "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800",
+        "body": "Create a file 'server.js', import 'http', and call createServer. Listen on port 3000 and visit http://localhost:3000."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Express.js in 20 Minutes",
+    "shortDescription": "Learn how Express simplifies routing and middleware for web applications.",
+    "author": "John Smith",
+    "authorImage": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop",
+    "date": "2026-04-22",
+    "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=800",
+    "content": "Express is the most popular web framework for Node.js. It gives you a clean way to define routes, handle requests, and plug in middleware.",
+    "sections": [
+      {
+        "subtitle": "Installing Express",
+        "image": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=800",
+        "body": "Run 'npm init -y' to create package.json, then 'npm install express' to add Express to your project."
+      },
+      {
+        "subtitle": "Defining Routes",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+        "body": "Use app.get('/', handler) to respond to GET requests. Routes can have parameters like '/blog/:id' for dynamic URLs."
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Clean and Simple CSS Layouts",
+    "shortDescription": "Use flexbox and grid to build beautiful layouts without heavy frameworks.",
+    "author": "Mia Wong",
+    "authorImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop",
+    "date": "2026-05-01",
+    "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800",
+    "content": "You do not need Bootstrap or Tailwind to make a clean site. Plain CSS with flexbox and grid is more than enough for most blog layouts.",
+    "sections": [
+      {
+        "subtitle": "Flexbox for Cards",
+        "image": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=800",
+        "body": "Wrap your cards in a flex container with 'display: flex; flex-wrap: wrap; gap: 1.5rem' for a responsive card grid."
+      },
+      {
+        "subtitle": "Typography Matters",
+        "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800",
+        "body": "Pick one body font and one heading font. Use generous line-height (around 1.6) so paragraphs are easy to read."
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "abc123",
+    "shortDescription": "abc123",
+    "author": "abc",
+    "date": "2026-05-13",
+    "image": "/images/4cover.webp",
+    "content": "ssssssssssssssssssss",
+    "sections": [],
+    "authorImage": "/images/4author.jpg"
+  }
+]

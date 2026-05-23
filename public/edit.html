@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Post</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <h1><a href="/">Teaching Blog</a></h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="form-box wide">
+      <h2>Edit Post</h2>
+      <p id="form-error" class="error" style="display:none;"></p>
+
+      <form id="post-form">
+        <div class="form-group">
+          <label>Title</label>
+          <input type="text" name="title" required />
+        </div>
+        <div class="form-group">
+          <label>Short Description</label>
+          <input type="text" name="shortDescription" required />
+        </div>
+        <div class="form-group">
+          <label>Author</label>
+          <input type="text" name="author" required />
+        </div>
+        <div class="form-group">
+          <label>Author Image</label>
+          <input type="file" id="author-file" accept="image/*" />
+          <input type="hidden" name="authorImage" />
+          <img id="author-preview" class="preview-img avatar-preview" style="display:none;" alt="Author preview" />
+        </div>
+        <div class="form-group">
+          <label>Cover Image</label>
+          <input type="file" id="cover-file" accept="image/*" />
+          <input type="hidden" name="image" />
+          <img id="cover-preview" class="preview-img" style="display:none;" alt="Cover preview" />
+        </div>
+        <div class="form-group">
+          <label>Main Content</label>
+          <textarea name="content" required></textarea>
+        </div>
+
+        <h3 style="margin-top:1.5rem;">Sections</h3>
+        <p class="hint" style="margin-top:0;">Edit existing sections or fill empty ones to add new sections (up to 3 total).</p>
+
+        <div id="sections"></div>
+
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Save Changes</button>
+          <a href="/dashboard" class="btn btn-secondary">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Teaching Blog</p>
+  </footer>
+
+  <script src="/js/form-shared.js"></script>
+  <script src="/js/edit.js"></script>
+</body>
+</html>
